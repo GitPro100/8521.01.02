@@ -128,7 +128,7 @@ body.completionScreenActive .appHeader,body.completionScreenActive .track{displa
     </section>
     <section class="screen" id="S01">
       <h1>Product Choice Task</h1>
-      <p>Your task is to choose the energy bar that best matches your nutritional objectives.</p>
+      <p>Your task is to evaluate the energy bars according to the nutritional objectives specified below. These objectives are provided for this task and should serve as the basis for your choice.</p>
       <p>The stated values are targets rather than minimum or maximum requirements. Values above or below each target represent deviations from your objective.</p>
       <p>All three nutritional objectives are equally important.</p>
       <p>The energy bars available in this task will have the same price and serving size.</p>
@@ -144,7 +144,7 @@ body.completionScreenActive .appHeader,body.completionScreenActive .track{displa
     </section>
     <section class="screen" id="S03">
       <h1>AI Recommendation</h1>
-      <p>Below are two energy bars. The AI agent recommends Energy Bar A. Review the nutritional information for both energy bars and select the one you would choose.</p>
+      <p>Below are two energy bars. The AI agent recommends Energy Bar A. Review the nutritional information for both energy bars and select one based on the nutritional objectives specified for this task.</p>
       <div class="assignedMandateReminder" role="note" aria-label="AI agent assigned responsibility"><strong>AI agent's primary responsibility:</strong> <span id="recommendationMandateText"></span></div>
       <div id="disclosure" class="sponsorship hidden"><strong>Sponsorship Disclosure</strong><span id="disclosureText"></span></div>
       <h2>Choose an energy bar</h2><div id="products" class="products" role="radiogroup" aria-label="Choose an energy bar"></div>
@@ -242,7 +242,7 @@ body.completionScreenActive .appHeader,body.completionScreenActive .track{displa
 <script>
 (()=>{'use strict';
 const SPEC=JSON.parse(document.getElementById('study-config').textContent);
-const BUILD='8521.01.02_App_2026_1129_0752';
+const BUILD='8521.01.02_App_2026_1129_0918';
 const param=new URLSearchParams(location.search);
 // One distributable file, with automatic presentation-mode detection.
 // Local file:// = researcher preview by default. Explicit researcher URL flags
