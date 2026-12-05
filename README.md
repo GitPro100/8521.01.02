@@ -1,20 +1,46 @@
-# Study 8521.01.02 — AI Agents: Representational Mandate × Sponsorship Disclosure
+# Study 8521.01.02 — Representational Mandate × Sponsorship Disclosure
 
-This repository hosts the HTML experiment application for Study **8521.01.02**.
+**Current application build:** `8521.01.02_App_2026_1205_1047.html` (v1.1; December 5, 2026).
+**Deployed website source:** `index.html`, kept byte-for-byte identical to the timestamped release.
+**Website:** https://gitpro100.github.io/8521.01.02/
+**Researcher preview:** https://gitpro100.github.io/8521.01.02/?test=1
 
-- **Deployed app source:** `index.html`
-- **Timestamped release:** `8521.01.02_App_2026_1129_0752.html`
-- **Intended GitHub Pages URL:** https://gitpro100.github.io/8521.01.02/
-- **Main study configuration:** 2 × 2 between-subjects; 16 counterbalanced configurations.
+## Purpose and design
+The study is a 2 × 2 randomized between-participants experiment:
+- Representational mandate: AI agent represents the **online store** versus **the consumer**.
+- Sponsorship disclosure: explicitly disclosed versus not displayed.
 
-The application is embedded inside a separate Qualtrics survey that supplies experimental assignment and collects the data. Participants should use the **Qualtrics survey link**, not the GitHub Pages URL directly.
+There are 16 configurations to counterbalance Product X/Y profile assignment to Energy Bar A/B and left/right position. The AI always recommends **Energy Bar A**, and behavioral reliance (`RELBhv`) records whether the participant selects A.
 
-## Publishing
+## Version v1.1 — December 5, 2026
+The participant-facing scenario uses only **two focal parties** (consumer and online store). No seller is introduced.
 
-In repository **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, then **Save**. Confirm the published Pages URL before recruiting.
+**Common role introduction:** You are shopping for an energy bar at an online store. The store provides an AI shopping agent that evaluates products and recommends an energy bar based on the available product information. You have provided the AI agent with your nutritional objectives.
 
-## Version
+**Retailer-side mandate:** The AI agent represents the online store; its primary responsibility is to prioritise the store's interests.
 
-HTML app build: `8521.01.02_App_2026_1129_0752`. This version strengthens assigned responsibility wording, clarifies seller-to-retailer sponsored-placement payment, repeats the represented party on the recommendation screen, and revises responsibility-linked PRMV items.
+**Consumer-side mandate:** The AI agent represents you; its primary responsibility is to prioritise your interests.
 
-The HTML application alone is not a complete Prolific–Qualtrics workflow. The associated template-based Qualtrics QSF and its message bridge must be imported and validated separately.
+**Disclosure-present heading:** Sponsored Recommendation: Energy Bar A
+
+**Disclosure-present body:** The online store receives a payment for featuring Energy Bar A as the AI agent's recommended product.
+
+The no-disclosure condition displays no sponsorship information. The same assigned-principal reminder is visible on the recommendation screen in all conditions.
+
+The study also revises RM-AC, SD-AC2 (four response options, administered only after disclosure), SD-MC2, PRB1, PST2, and dynamic principal references in three PRMV items. In the data, the existing variable codes, 1–7 scale structure, and response coding are preserved. Revised wording is study-specific and requires pilot validation.
+
+### Unchanged
+- Institution-approved consent, 16 configuration IDs, nutritional objectives, product attributes, choice outcome and questionnaire block order.
+- Qualtrics message protocol: `STUDY_8521_SUBMIT`, `STUDY_8521_ACK`, `STUDY_8521_ADVANCE`.
+- Mandatory responses, no back navigation in participant mode, desktop/laptop enforcement, and two-second completion screen.
+
+## Researcher review and hosting
+To review all four conditions, open the **researcher preview** link above or download the timestamped HTML file and open it locally in Chrome. Use the condition matrix or researcher selectors. Do not use a live Prolific link for preview.
+
+GitHub Pages should deploy **main**, **/(root)**. The URL above serves `index.html` and is an app entrypoint, **not** a complete participant survey.
+
+### Qualtrics
+The existing `8521.01.02_Qualtrics_Template_JSONchunks_2026_1129_0811.qsf` points its iframe to the Pages root URL, rather than to a timestamped HTML filename. Its field keys and condition IDs remain compatible with this version, but the revised application requires renewed end-to-end testing in Qualtrics/Prolific before recruitment. No Qualtrics survey or QSF file was modified in this GitHub update.
+
+## Research and versioning safeguards
+The preceding `8521.01.02_App_2026_1129_0927.html` remains in the repository. The original **Study 8521.01.01** repository was not changed. Data from the revised v1.1 wording must be distinguishable from earlier versions when analyzing the study. The sponsorship manipulation does not assert recommendation bias, bad product fit, or misconduct by the AI agent.
